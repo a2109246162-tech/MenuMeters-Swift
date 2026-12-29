@@ -4,6 +4,8 @@
 > 单文件源码、零第三方依赖，实时显示 **CPU / GPU / 内存** 占用率。
 > 实测：安装包 ~250 KB · 常驻内存 ~16 MB · 稳态 CPU < 1%。
 
+<!-- 待补截图：菜单栏 C/G/M 三项 + 下拉菜单 -->
+
 ```
 菜单栏预览（圆点颜色可逐项自定义）：
   ● C  16%    ● G   8%    ● M  61%
@@ -173,6 +175,10 @@ vm_stat                                              # 内存对照
 ## License
 
 [MIT](LICENSE) — 自由使用、修改、分发，欢迎 Star 和 PR。
+
+## 相关项目
+
+- [SysMonitor](https://github.com/a2109246162-tech/SysMonitor) — Windows 桌面硬件监控贴片（纯 Win32 + C，71 KB）。
 
 ## 致谢
 
